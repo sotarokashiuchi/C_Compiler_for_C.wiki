@@ -1,14 +1,14 @@
-<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="302px" height="121px" viewBox="-0.5 -0.5 302 121" content="&lt;mxfile&gt;&lt;diagram id=&quot;K-1ELK9Niin4uE47sR2A&quot; name=&quot;Page-1&quot;&gt;1ZfLboMwEEW/hmUlXgGyTEnabrrKomsXHEAymBoTSL++Bo8hFkpVqYKQDfHcGT/uMbKJ4YR5+8pQmb7TGBPDNuPWcPaGbdu+K56dcAHBDaSQsCyWkjUKx+wbg2iCWmcxrrRCTinhWamLES0KHHFNQ4zRRi87UaLPWqIET4RjhMhU/chinko12Jij/oazJFUzWyZkcqSKQahSFNPmSnIOhhMySrls5W2IScdOcZH9Xm5kh4UxXPA/dYAeFb8oczgWXiEsaCF+nlOeExFZonmiBYcNsVwRy+5dn5srUFPQmkVQZcOmIZZgqPIH9+KtwTTHnF1ECcME8eysj45g/5KhbrQoGuDyhmN7LY6DpRw7a3G8WcqxuxbH24Ucw9RnRGoY1LA9wsGahsL7qqlKPFW96Z0osNyy7Z2rvGglso6pscQq5HAyM4VMiDiCO7ZNmnF8LFGPphGXgM4bVosZx+3vhKfs1CWiTlu4QwIIm/FA9kBKr85i1/w/7M18sHdqpE82Ul4ffMvR4VvecvT9+eg/Pwb94TvoDvSD+eiHD0J/ez/62/no7x+DvuMvRl+E44d4n7v6N+McfgA=&lt;/diagram&gt;&lt;/mxfile&gt;">
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="301px" height="121px" viewBox="-0.5 -0.5 301 121" content="&lt;mxfile&gt;&lt;diagram id=&quot;K-1ELK9Niin4uE47sR2A&quot; name=&quot;Page-1&quot;&gt;1ZfBcoIwEIafhmNnIEHUo1VrLz156DnCCkwDoTEI9ukbzUbMOHY600HqRbP/bjb5v8wE8Oi8aFeSVdmbSIB7xE9ajy48QsIg0r9H4WCEkU+NkMo8MVLQCev8C1D0Ua3zBHZOoRKCq7xyxViUJcTK0ZiUonHLtoK7q1YshSthHTN+rb7nicqMOhn5nf4KeZrZlQMfMxsWf6RS1CWu5xFKQuKTqUkXzPbC+l3GEtFcSHTp0bkUQplR0c6BH9FabGbey43sed8SSvWrCThjpw7WOyQaBYalKPXfc6YKrqNAD7eiVHheQajj6wVtR1HLGFsSPEImU8CqsZGOi11Mw02uQBSg5EEXSOBM5Xv3XBgeb3qu6yzqAbq84ZgM5HgymGM6kOPRYI7DgRxPh3KMe9kzXoO9eSKu0JqDIvqshU087U6mZ7ogCKv25Nzm9Sg1ddL20rsw7UzmGjLn+oY+sm2yXMG6YidWjX5GuLxv8t2DVND+yA6zxF7G+IiZYNh093WEUnZxVYf+32GP+oM9s502sqP8/+AH1IUfRPejP+6P/vNj0D+/Jg1Af9If/fmD0J8OR3/aH/3FY9Cn47vR12H3In7KXXzs0OU3&lt;/diagram&gt;&lt;/mxfile&gt;" style="background-color: rgb(36, 32, 41);">
     <defs/>
     <g>
-        <path d="M 140.63 39 L 122.43 75.35" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 120.08 80.05 L 120.08 72.22 L 122.43 75.35 L 126.34 75.35 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
-        <path d="M 159.37 39 L 177.57 75.35" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 179.92 80.05 L 173.66 75.35 L 177.57 75.35 L 179.92 72.22 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
-        <path d="M 128.83 34.17 L 56.62 82.4" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 52.25 85.31 L 56.13 78.51 L 56.62 82.4 L 60.02 84.33 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
-        <path d="M 171.17 34.17 L 243.38 82.4" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 247.75 85.31 L 239.98 84.33 L 243.38 82.4 L 243.87 78.51 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 140.65 39 L 122.35 75.34" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 119.99 80.03 L 120.01 72.2 L 122.35 75.34 L 126.26 75.35 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 159.35 39 L 177.65 75.34" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 180.01 80.03 L 173.74 75.35 L 177.65 75.34 L 179.99 72.2 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 128.73 34.11 L 56.51 82.32" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 52.14 85.24 L 56.02 78.44 L 56.51 82.32 L 59.91 84.26 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 171.27 34.11 L 243.49 82.32" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 247.86 85.24 L 240.09 84.26 L 243.49 82.32 L 243.98 78.44 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
         <ellipse cx="150" cy="20" rx="30" ry="20" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="all"/>
         <g transform="translate(-0.5 -0.5)">
             <switch>
