@@ -6,6 +6,9 @@ Welcome to the C_Compiler_for_C wiki!
 ## if else
 ![if else](<_attachment/if else.drawio.svg>)
 
+## while
+![while](_attachment/while.drawio.svg)
+
 ## for(A; B; C) D;
 ![for](_attachment/for.drawio.svg)
 
