@@ -1,30 +1,30 @@
-<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="301px" height="121px" viewBox="-0.5 -0.5 301 121" content="&lt;mxfile&gt;&lt;diagram id=&quot;K-1ELK9Niin4uE47sR2A&quot; name=&quot;Page-1&quot;&gt;1ZfBbqMwEIafhuNKgEkCx5am7WVPOezZhQlYNZgaE8g+fR08DqAoVaUoIUFI2P/M2OPPJhMcEhfdm6RV/lekwB3fTTuHvDi+H/i+c7jddI9CFBohkyw1kjcIG/YfUHRRbVgK9cRRCcEVq6ZiIsoSEjXRqJSinbptBZ/OWtEMToRNQvmp+o+lKjdquHAH/R1YltuZPRctHzT5zKRoSpzP8Ymm4fqRMRfUjoX+dU5T0Y4ksnZILIVQplV0MfADWovNxL2esR7zllCqXwVgRK32du2QahTYLUWpH8+5Krjuebq5FaXC/fIC3a+VFJ8QCy5kH07W/aUtp6nYuUQjE5wMz4miMgP0WhnpkMYoDNN/A1GAknvtIIFTxXbTHaO48dnRb1i8buD6z7Dw745FOBsLciGL/h2AFK3HY+7+iGnLOB/p0F8X4FvMhi+4u6MUzcUCc9lR3oD9UVxyhYueQFp+NcIa/tQ9jift4AVV16/c2nUrM37SjqWzMMMZyyl+znXxOFBvc6ZgU9GeVavL13QnzvLdgVTQ/cgOrb6tE1j9Quy2QylZopSPqkjgXg57cT3YT3akDzlQvj/4HpnC95a3o7+6Hv3nx6B//Ac3A/3wevTjB6EfzUc/uh79l8egT1Y3o6+7wzdCbxt9h5H1Nw==&lt;/diagram&gt;&lt;/mxfile&gt;" style="background-color: rgb(36, 32, 41);">
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="301px" height="121px" viewBox="-0.5 -0.5 301 121" content="&lt;mxfile&gt;&lt;diagram id=&quot;K-1ELK9Niin4uE47sR2A&quot; name=&quot;Page-1&quot;&gt;1ZdNj5swEIZ/DcdKYJOv426S3V7aSs2hx8oLE0BrMDUmkP76GjwOIJTVShElQZGw35mxx48NExy6TetXyfL4mwiBO8QNa4fuHEJ8Qpzm54ZnIxDXN0Ikk9BIXicckr+AootqmYRQDByVEFwl+VAMRJZBoAYak1JUQ7ej4MNZcxbBSDgEjI/VX0moYqOuF26nf4Ukiu3MnouWNxa8R1KUGc7nEKppuGRjzCmzY6F/EbNQVD2J7h26lUIo00rrLfAGrcVm4l6uWC95S8jUpwIwolBnu3YINQrsZiLTt+dYpVz3PN08ikzhfnm+7hdKinfYCi5kG0737aUt41TsXKKUAU6G50QxGQF6rYzUpNELw/RfQaSg5Fk7SOBMJafhjjHc+Oji1y1eN3D9V1iQu2Oxno0FvZFF+wxAiNbLMXc/xHRMOO/p0F434FvMhs+/u6O0mYsF5nJivAT7UlxyhYseQFr+KYU1fClaHE/awfPzul25tetW1Ny/736//Phph9OJmBGNcbwDnOv60YCv4kTBIWctrkpXsOFmXEV8Aqmg/hAfWomPL3gsgGvsVr1qglLcKyQ26hbei+l4P9mR3mRH+f7ge3QI31uO6S8nor+ajv7zY9C//Imbgf56OvrbB6G/mY/+Zjr6u8egT1f/jb7udp8Jra33KUb3/wA=&lt;/diagram&gt;&lt;/mxfile&gt;" style="background-color: rgb(36, 32, 41);">
     <defs/>
     <g>
-        <path d="M 140.65 39 L 122.35 75.34" fill="none" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 119.99 80.03 L 120.01 72.2 L 122.35 75.34 L 126.26 75.35 Z" fill="#eeeeee" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="all"/>
-        <path d="M 159.35 39 L 177.65 75.34" fill="none" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="stroke"/>
-        <path d="M 180.01 80.03 L 173.74 75.35 L 177.65 75.34 L 179.99 72.2 Z" fill="#eeeeee" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="all"/>
-        <path d="M 128.73 34.11 L 56.51 82.32" fill="none" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 140.45 39.42 L 122.35 75.34" fill="none" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 119.99 80.03 L 120.01 72.2 L 122.35 75.34 L 126.27 75.35 Z" fill="#eeeeee" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 159.55 39.42 L 177.65 75.34" fill="none" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 180.01 80.03 L 173.73 75.35 L 177.65 75.34 L 179.99 72.2 Z" fill="#eeeeee" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 125.92 35.97 L 56.51 82.32" fill="none" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="stroke"/>
         <path d="M 52.14 85.24 L 56.02 78.44 L 56.51 82.32 L 59.91 84.26 Z" fill="#eeeeee" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="all"/>
-        <path d="M 171.27 34.11 L 243.49 82.32" fill="none" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 174.08 35.97 L 243.49 82.32" fill="none" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="stroke"/>
         <path d="M 247.86 85.24 L 240.09 84.26 L 243.49 82.32 L 243.98 78.44 Z" fill="#eeeeee" stroke="#eeeeee" stroke-miterlimit="10" pointer-events="all"/>
-        <ellipse cx="150" cy="20" rx="30" ry="20" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="all"/>
+        <ellipse cx="150" cy="20" rx="40" ry="20" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" pointer-events="all"/>
         <g transform="translate(-0.5 -0.5)">
             <switch>
                 <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
-                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 20px; margin-left: 121px;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 78px; height: 1px; padding-top: 20px; margin-left: 111px;">
                         <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: center;">
                             <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
                                 <font style="font-size: 14px;">
-                                    for
+                                    ND_FOR
                                 </font>
                             </div>
                         </div>
                     </div>
                 </foreignObject>
                 <text x="150" y="24" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px" text-anchor="middle">
-                    for
+                    ND_FOR
                 </text>
             </switch>
         </g>
