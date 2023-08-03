@@ -10,7 +10,7 @@ Welcome to the C_Compiler_for_C wiki!
 ![for](_attachment/for.drawio.svg)
 
 ## funcCall()
-![funcCall](_attachment/function.drawio.svg)
+![funcCall](_attachment/funcCall.drawio.svg)
 
 ## funcDefine
 ![funcDefine](_attachment/funcDefine.drawio.svg)
